@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+just creating whatever my heart (and brain) desires.
+
 <!--
 **csierra988/csierra988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
